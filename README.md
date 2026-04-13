@@ -1,0 +1,2 @@
+# cerca-legal
+Privacy page
